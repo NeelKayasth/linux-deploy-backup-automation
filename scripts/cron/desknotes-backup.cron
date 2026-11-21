@@ -1,0 +1,7 @@
+# Example crontab for a daily desk notes backup.
+# backup.sh deletes database dumps and file archives older than 7 days.
+# Change the path to the checkout on the server, then install with:
+#   crontab scripts/cron/desknotes-backup.cron
+#
+# The log directory must exist and be writable by the user who owns the crontab.
+15 2 * * * cd /opt/desknotes && ./scripts/backup.sh >> /var/log/desknotes-backup.log 2>&1
