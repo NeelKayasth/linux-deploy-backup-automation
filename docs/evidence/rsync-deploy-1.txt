@@ -1,0 +1,13 @@
+===== DEPLOY 1 =====
+Deploying /home/ubuntu/work/Take-Home-Assignment/app/ -> /var/www/desknotes/
+.d..t.og... ./
+cd+++++++++ public/
+>f+++++++++ public/health.php
+>f+++++++++ public/index.php
+>f+++++++++ public/style.css
+cd+++++++++ src/
+>f+++++++++ src/bootstrap.php
+>f+++++++++ src/notes.php
+>f+++++++++ src/release.php
+Installed /var/www/desknotes/.env with mode 640.
+Deploy finished: /var/www/desknotes

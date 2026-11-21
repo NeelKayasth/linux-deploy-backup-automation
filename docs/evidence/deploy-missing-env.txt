@@ -1,0 +1,2 @@
+Missing /tmp/desknotes-no-such.env. Copy .env.example to .env and set the DB_* values before deploying.
+exit:1

@@ -1,0 +1,2 @@
+mysql --defaults-extra-file (wrong password) -e 'SELECT 1' desknotes
+mysql_exit:1

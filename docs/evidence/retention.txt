@@ -1,0 +1,13 @@
+===== RETENTION =====
+before:
+total 8
+-rw-r--r-- 1 ubuntu ubuntu   11 Nov 11 12:57 desknotes-20000101-000000.sql
+-rw------- 1 ubuntu ubuntu 3037 Nov 21 12:57 desknotes-20261121-125745.sql
+/home/ubuntu/work/Take-Home-Assignment/backups/db/desknotes-20000101-000000.sql
+Database backup: /home/ubuntu/work/Take-Home-Assignment/backups/db/desknotes-20261121-125745.sql
+File backup: /home/ubuntu/work/Take-Home-Assignment/backups/files/app-20261121-125745.tar.gz
+Retention: delete backups older than 7 days.
+after:
+total 4
+-rw------- 1 ubuntu ubuntu 3037 Nov 21 12:57 desknotes-20261121-125745.sql
+old dump removed

@@ -1,0 +1,8 @@
+===== RESTORE =====
+Restored backups/db/desknotes-20261121-125745.sql into desknotes_restore.
+Rows now in desknotes_restore.notes:
+id	title	status
+1	Renew the intranet TLS certificate	open
+2	Reception printer jam on tray 2	done
+3	Holiday banner still says last year	done
+4	Lobby plant needs water	open

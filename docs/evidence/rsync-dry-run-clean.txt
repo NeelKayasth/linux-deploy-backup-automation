@@ -1,0 +1,2 @@
+===== DRY RUN no changes =====
+Dry run: /home/ubuntu/work/Take-Home-Assignment/app/ -> /var/www/desknotes/

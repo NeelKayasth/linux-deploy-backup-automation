@@ -1,0 +1,3 @@
+Database backup: /home/ubuntu/work/Take-Home-Assignment/backups/db/desknotes-20261121-131108-959494749.sql
+File backup: /home/ubuntu/work/Take-Home-Assignment/backups/files/app-20261121-131108-959494749.tar.gz
+Retention: delete backups older than 7 days.

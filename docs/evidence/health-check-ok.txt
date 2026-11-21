@@ -1,0 +1,35 @@
+===== HEALTH CHECK OK =====
+Checking MySQL as desknotes_app on 127.0.0.1:3306...
+MySQL ok.
+Checking http://127.0.0.1/health.php...
+HTTP 200
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Desk notes health</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header class="top">
+            <div>
+                <h1>Desk notes health</h1>
+                <p class="sub">PHP is running. The database line is the check that matters for the app.</p>
+            </div>
+            <a href="index.php">Notes</a>
+        </header>
+        <ul class="checks">
+                            <li>release: 1.0.1</li>
+                            <li>php: 8.3.6</li>
+                            <li>sapi: apache2handler</li>
+                            <li>mysqli: yes</li>
+                            <li>pdo_mysql: yes</li>
+                            <li>db: ok</li>
+                    </ul>
+    </main>
+</body>
+</html>
+
+Health check passed.

@@ -1,0 +1,28 @@
+=== listeners before ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      80         127.0.0.1:3306       0.0.0.0:*          
+LISTEN 0      511        127.0.0.1:80         0.0.0.0:*          
+=== apachectl stop ===
+=== listeners after apache stop ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      80         127.0.0.1:3306       0.0.0.0:*          
+curl while apache is stopped: HTTP 000
+curl_failed:7
+=== apachectl start ===
+=== listeners after apache start ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      80         127.0.0.1:3306       0.0.0.0:*          
+LISTEN 0      511        127.0.0.1:80         0.0.0.0:*          
+health HTTP 200
+=== mysqladmin shutdown ===
+=== listeners after mysql stop ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      511        127.0.0.1:80         0.0.0.0:*          
+=== mysql processes after stop ===
+=== mysqld_safe start ===
+mysqladmin ping ok
+=== listeners after mysql start ===
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      80         127.0.0.1:3306       0.0.0.0:*          
+LISTEN 0      511        127.0.0.1:80         0.0.0.0:*          
+health HTTP 200

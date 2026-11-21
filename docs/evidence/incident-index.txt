@@ -1,0 +1,3 @@
+HTTP index:
+500
+Desk notes Desk notes Internal board for SSB Digital. Release 1.0.1. Health Could not connect to the database. Check the Apache error log and .env. The notes list is unavailable until the database connection works.

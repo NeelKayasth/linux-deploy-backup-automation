@@ -1,0 +1,4 @@
+tail /var/log/apache2/desknotes-error.log
+[Sat Nov 21 12:58:22.585443 2026] [php:notice] [pid 19683] [client 127.0.0.1:57790] desknotes health db check failed: Access denied for user 'desknotes_app'@'localhost' (using password: YES)
+[Sat Nov 21 12:58:50.490329 2026] [php:notice] [pid 19685] [client 127.0.0.1:43438] desknotes health db check failed: Access denied for user 'desknotes_app'@'localhost' (using password: YES)
+[Sat Nov 21 12:58:50.514343 2026] [php:notice] [pid 19686] [client 127.0.0.1:43446] desknotes connection failed: Access denied for user 'desknotes_app'@'localhost' (using password: YES)

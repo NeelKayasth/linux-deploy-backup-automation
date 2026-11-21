@@ -1,0 +1,11 @@
+===== PERMS =====
+750 ubuntu www-data /var/www/desknotes
+750 ubuntu www-data /var/www/desknotes/src
+640 ubuntu www-data /var/www/desknotes/src/bootstrap.php
+640 ubuntu www-data /var/www/desknotes/src/release.php
+640 ubuntu www-data /var/www/desknotes/src/notes.php
+750 ubuntu www-data /var/www/desknotes/public
+640 ubuntu www-data /var/www/desknotes/public/style.css
+640 ubuntu www-data /var/www/desknotes/public/index.php
+640 ubuntu www-data /var/www/desknotes/public/health.php
+640 ubuntu www-data /var/www/desknotes/.env

@@ -1,0 +1,49 @@
+=== syslog sample ===
+Apache vhost:
+VirtualHost configuration:
+*:80                   desknotes.local (/etc/apache2/sites-enabled/desknotes.conf:11)
+ServerRoot: "/etc/apache2"
+Main DocumentRoot: "/var/www/html"
+Main ErrorLog: "/var/log/apache2/error.log"
+Mutex mpm-accept: using_defaults
+Mutex watchdog-callback: using_defaults
+Mutex default: dir="/var/run/apache2/" mechanism=default 
+PidFile: "/var/run/apache2/apache2.pid"
+Define: DUMP_VHOSTS
+Define: DUMP_RUN_CFG
+User: name="www-data" id=33
+Group: name="www-data" id=33
+
+Apache log files:
+total 20
+-rw-r----- 1 root adm    86 Nov 21 12:49 access.log
+-rw-r--r-- 1 root root 4284 Nov 21 12:59 desknotes-access.log
+-rw-r--r-- 1 root root  568 Nov 21 12:58 desknotes-error.log
+-rw-r----- 1 root adm   941 Nov 21 12:59 error.log
+-rw-r----- 1 root adm     0 Nov 21 12:48 other_vhosts_access.log
+
+PHP apache ini:
+display_errors = Off
+log_errors = On
+
+MariaDB variables:
+bind_address	127.0.0.1
+log_error	
+port	3306
+socket	/run/mysqld/mysqld.sock
+
+mysqld command line:
+mysql      21414   21284 19 12:59 ?        00:00:00 /usr/sbin/mariadbd --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib/mysql/plugin --user=mysql --skip-log-error --pid-file=/run/mysqld/mysqld.pid --socket=/run/mysqld/mysqld.sock
+
+syslog lines tagged mysqld (if any):
+no /var/log/syslog
+alternatives.log
+apache2
+apt
+bootstrap.log
+btmp
+dpkg.log
+faillog
+fontconfig.log
+journal
+lastlog
