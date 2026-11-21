@@ -36,7 +36,7 @@ fi
 mkdir -p "$BACKUP_DIR/db" "$BACKUP_DIR/files"
 chmod 700 "$BACKUP_DIR" "$BACKUP_DIR/db" "$BACKUP_DIR/files"
 
-stamp="$(date +%Y%m%d-%H%M%S)"
+stamp="$(date +%Y%m%d-%H%M%S-%N)"
 db_out="$BACKUP_DIR/db/${DB_NAME}-${stamp}.sql"
 file_out="$BACKUP_DIR/files/app-${stamp}.tar.gz"
 cnf="$(mysql_client_cnf)"

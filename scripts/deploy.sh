@@ -107,7 +107,8 @@ if [[ ! -d "$parent" ]]; then
 fi
 
 RSYNC=(
-    rsync -a --delete --itemize-changes
+    rsync -rlt --delete --itemize-changes
+    --chmod=D750,F640
     --exclude '.git/'
     --exclude '.env'
     --exclude 'logs/'
