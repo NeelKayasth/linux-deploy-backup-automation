@@ -20,7 +20,7 @@ phpMyAdmin, logged in as `desknotes_app`, imported `database/sample-data.sql`. T
 
 ## Verify
 
-Clone the repo, copy `.env.example` to `.env`, set a password, and run `scripts/setup-db.sh`, then `sudo scripts/deploy.sh --dry-run` and `sudo scripts/deploy.sh`. Open `http://127.0.0.1/health.php` and `http://127.0.0.1/index.php`. Import `database/sample-data.sql`. The README has the exact commands. Screenshots from this run are `screenshots/health.png`, `screenshots/notes.png`, `screenshots/phpmyadmin-login.png`, and `screenshots/phpmyadmin-notes.png`. Transcripts are under `docs/evidence/`.
+Clone the repo, copy `.env.example` to `.env`, set a password, and run `scripts/setup-db.sh`, then `sudo scripts/deploy.sh --dry-run` and `sudo scripts/deploy.sh`. Open `http://127.0.0.1/health.php` and `http://127.0.0.1/index.php`. Import `database/sample-data.sql`. The README has the exact commands. `docs/step-by-step.md` walks the same run with one picture per step: services, the health page, the notes list, the database user, phpMyAdmin import and export, the rsync dry-run, backup and restore, permissions, and the wrong-password health page. Transcripts are under `docs/evidence/`.
 
 ## Limits
 

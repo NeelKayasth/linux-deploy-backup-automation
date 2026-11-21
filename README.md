@@ -4,6 +4,8 @@ Small internal notes board for the SSB Digital junior DevOps / web operations ta
 
 Database settings live in `.env`. That file is gitignored. `.env.example` has the keys and a placeholder password.
 
+`docs/step-by-step.md` is the same setup in picture order: services, the notes page, the database user, phpMyAdmin import and export, the rsync dry-run, backup and restore, permissions, and the wrong-password incident.
+
 ## Environment
 
 Tested on Ubuntu 24.04.5 with Apache 2.4.58, PHP 8.3.6 (`apache2handler`), MariaDB 10.11.14, rsync 3.2.7, and phpMyAdmin 5.2.2.
