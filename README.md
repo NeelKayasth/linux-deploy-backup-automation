@@ -1,6 +1,6 @@
-# Desk notes
+#  linux-deploy-backup-automation
 
-Small internal notes board for the SSB Digital junior DevOps / web operations take-home. It lists rows from MySQL and can add a note or update the body and status. The stack is Apache, PHP, and MariaDB. phpMyAdmin is used for the import and export.
+It lists rows from MySQL and can add a note or update the body and status. The stack is Apache, PHP, and MariaDB. phpMyAdmin is used for the import and export.
 
 Database settings live in `.env`. That file is gitignored. `.env.example` has the keys and a placeholder password.
 
